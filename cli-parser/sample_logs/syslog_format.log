@@ -1,0 +1,15 @@
+Sep 18 10:15:30 web-server nginx[1234]: 192.168.1.10 - - [18/Sep/2023:10:15:30 +0000] "GET /index.html HTTP/1.1" 200 1024
+Sep 18 10:15:31 web-server nginx[1234]: 192.168.1.11 - - [18/Sep/2023:10:15:31 +0000] "GET /style.css HTTP/1.1" 200 2048
+Sep 18 10:15:32 web-server nginx[1234]: 192.168.1.12 - - [18/Sep/2023:10:15:32 +0000] "POST /api/login HTTP/1.1" 401 128
+Sep 18 10:15:33 app-server gunicorn[5678]: Starting worker process [5679]
+Sep 18 10:15:34 app-server gunicorn[5678]: Worker process 5679 is ready
+Sep 18 10:15:35 database postgresql[9101]: LOG: connection received: host=192.168.1.50 port=5432
+Sep 18 10:15:36 database postgresql[9101]: LOG: connection authorized: user=webapp database=production
+Sep 18 10:15:37 app-server django[5679]: INFO - User authentication successful for user_id: 42
+Sep 18 10:15:38 app-server django[5679]: WARNING - Slow query detected: SELECT * FROM orders WHERE created > '2023-01-01'
+Sep 18 10:15:39 database postgresql[9101]: ERROR: relation "missing_table" does not exist at character 15
+Sep 18 10:15:40 app-server django[5679]: ERROR - Database query failed: relation "missing_table" does not exist
+Sep 18 10:15:41 monitoring collectd[1122]: CPU usage: 85% (threshold: 80%)  
+Sep 18 10:15:42 monitoring collectd[1122]: Memory usage: 4.2GB/8GB (52%)
+Sep 18 10:15:43 security fail2ban[3344]: WARNING - Multiple failed login attempts from 203.0.113.42
+Sep 18 10:15:44 security fail2ban[3344]: INFO - Banned IP 203.0.113.42 for 600 seconds

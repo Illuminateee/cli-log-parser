@@ -1,0 +1,16 @@
+2023-09-18 08:30:15.123 [INFO] [WebServer] (main-thread) Server starting on port 8080
+2023-09-18 08:30:15.456 [INFO] [Database] (db-pool-1) Database connection established
+2023-09-18 08:30:16.789 [DEBUG] [Authentication] (auth-thread) Loading user credentials
+2023-09-18 08:30:17.012 [INFO] [WebServer] (main-thread) Server ready to accept connections
+2023-09-18 08:35:22.345 [WARN] [Database] (db-pool-2) Connection pool running low: 2/10 connections available
+2023-09-18 08:40:33.678 [ERROR] [Authentication] (auth-thread) Failed login attempt for user: admin@example.com
+2023-09-18 08:40:33.890 [INFO] [Security] (security-monitor) Suspicious activity detected from IP: 192.168.1.100
+2023-09-18 08:45:44.123 [INFO] [WebServer] (worker-1) Processing GET request for /api/users
+2023-09-18 08:45:44.234 [DEBUG] [Database] (db-pool-3) Executing query: SELECT * FROM users WHERE active = 1
+2023-09-18 08:45:44.345 [INFO] [WebServer] (worker-1) Request completed successfully in 222ms
+2023-09-18 08:50:55.456 [ERROR] [Database] (db-pool-1) Query timeout after 30 seconds: SELECT * FROM large_table
+2023-09-18 08:50:55.567 [WARN] [WebServer] (worker-2) Request failed with database timeout
+2023-09-18 08:55:06.678 [FATAL] [System] (monitor) Out of memory error - system critical
+2023-09-18 08:55:06.789 [ERROR] [WebServer] (main-thread) Server shutdown initiated due to critical error
+2023-09-18 08:55:07.890 [INFO] [WebServer] (main-thread) All connections closed gracefully
+2023-09-18 08:55:08.123 [INFO] [System] (shutdown) Application terminated

@@ -1,0 +1,12 @@
+{"timestamp": "2023-09-18T10:30:15.123Z", "level": "INFO", "component": "APIGateway", "message": "Request received", "request_id": "req-12345", "method": "POST", "path": "/api/v1/orders"}
+{"timestamp": "2023-09-18T10:30:15.234Z", "level": "DEBUG", "component": "OrderService", "message": "Validating order data", "request_id": "req-12345", "order_id": "ord-67890"}
+{"timestamp": "2023-09-18T10:30:15.345Z", "level": "INFO", "component": "PaymentService", "message": "Processing payment", "request_id": "req-12345", "amount": 99.99, "currency": "USD"}
+{"timestamp": "2023-09-18T10:30:15.456Z", "level": "ERROR", "component": "PaymentService", "message": "Payment gateway timeout", "request_id": "req-12345", "gateway": "stripe", "error_code": "TIMEOUT"}
+{"timestamp": "2023-09-18T10:30:15.567Z", "level": "WARN", "component": "OrderService", "message": "Retrying payment processing", "request_id": "req-12345", "attempt": 2}
+{"timestamp": "2023-09-18T10:30:16.678Z", "level": "INFO", "component": "PaymentService", "message": "Payment successful", "request_id": "req-12345", "transaction_id": "txn-98765"}
+{"timestamp": "2023-09-18T10:30:16.789Z", "level": "INFO", "component": "OrderService", "message": "Order created successfully", "request_id": "req-12345", "order_id": "ord-67890", "status": "confirmed"}
+{"timestamp": "2023-09-18T10:30:16.890Z", "level": "INFO", "component": "NotificationService", "message": "Sending confirmation email", "request_id": "req-12345", "email": "customer@example.com"}
+{"timestamp": "2023-09-18T10:31:22.123Z", "level": "ERROR", "component": "InventoryService", "message": "Item out of stock", "item_id": "item-555", "requested_quantity": 5, "available_quantity": 0}
+{"timestamp": "2023-09-18T10:32:33.234Z", "level": "INFO", "component": "CacheService", "message": "Cache hit", "key": "user:12345", "ttl": 3600}
+{"timestamp": "2023-09-18T10:33:44.345Z", "level": "WARN", "component": "RateLimiter", "message": "Rate limit exceeded", "client_ip": "203.0.113.10", "endpoint": "/api/v1/search", "limit": 100}
+{"timestamp": "2023-09-18T10:34:55.456Z", "level": "FATAL", "component": "DatabaseConnection", "message": "All database connections exhausted", "active_connections": 50, "max_connections": 50}
